@@ -54,14 +54,11 @@ SEO 최적화 | CSR 특성상 보완책을 사용해도 SEO 최적화 제한적 
 </ul>
 </li>
 </ol>
-<h3>Node.js</h3>
-<ul>
-<li>대부분의 라이브러리들은 node.js 최소 버전을 명시하므로 최신 버전을 사용해도 된다고 판단</li>
-<li>현재 node.js LTS인 22.14.0 사용.</li>
-</ul>
-<!-- notionvc: 7315228e-d750-4e3d-9c0d-020f8f22b3dd --><!--EndFragment-->
+
+
+
 </body>
-</html>###프레임워크 / 개발 언어
+</html>
 
 **Next.js**
 
