@@ -19,11 +19,14 @@
 
 ## 설계과제
 프론트엔드 기술 스택 선정 근거 작성   
-https://www.notion.so/1d0327b0321881e5b38fe961c39f7d6e?pvs=4    
-https://github.com/100-hours-a-week/1-team-YouTIL-fe/wiki/%5BFE%5D-%EA%B8%B0%EC%88%A0-%EC%84%A0%EC%A0%95-%EA%B7%BC%EA%B1%B0
+[노션에서 보기](https://www.notion.so/1d0327b0321881e5b38fe961c39f7d6e?pvs=4)
+<br/>
+[깃허브에서 보기](https://github.com/100-hours-a-week/1-team-YouTIL-fe/wiki/%5BFE%5D-%EA%B8%B0%EC%88%A0-%EC%84%A0%EC%A0%95-%EA%B7%BC%EA%B1%B0)
 
-User FlowChart 작성 - draw.io로 열기   
-https://drive.google.com/file/d/14Ha3Gbat4fT5hjBydg9554Hu1-v646hp/view?usp=sharing
+User FlowChart 작성  
+[draw.io에서 보기](https://drive.google.com/file/d/14Ha3Gbat4fT5hjBydg9554Hu1-v646hp/view?usp=sharing)
+<br/>
+[깃허브에서 보기]
 
 
 ## 개발 일정
