@@ -26,7 +26,7 @@
 User FlowChart 작성  
 [draw.io에서 보기](https://drive.google.com/file/d/14Ha3Gbat4fT5hjBydg9554Hu1-v646hp/view?usp=sharing)
 <br/>
-[깃허브에서 보기]
+[깃허브에서 보기](https://github.com/100-hours-a-week/1-team-YouTIL-fe/wiki/%5BFE%5D-%EC%9C%A0%EC%A0%80-%ED%94%8C%EB%A1%9C%EC%9A%B0-%EC%B0%A8%ED%8A%B8)
 
 
 ## 개발 일정
