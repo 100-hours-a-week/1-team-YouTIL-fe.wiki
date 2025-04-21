@@ -1,3 +1,6 @@
+## 해당 IO를 통해서 보는것을 권장드립니다
+![Image](https://github.com/user-attachments/assets/e21b5292-fbf8-4cab-b7de-5ab9909265a5)
+
 ## 로그인
 ![Image](https://github.com/user-attachments/assets/d8bbe49d-9358-48fe-b0f5-362c90f68133)
 
