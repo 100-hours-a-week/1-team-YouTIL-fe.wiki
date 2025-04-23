@@ -31,7 +31,7 @@ User FlowChart 작성
 프론트엔드 프로젝트 도메인 테크스펙   
 [노션에서 보기](https://www.notion.so/1d0327b0321881e5b38fe961c39f7d6e?pvs=4)
 <br/>
-[깃허브에서 보기](https://github.com/100-hours-a-week/1-team-YouTIL-fe/wiki/%5BFE%5D-%EA%B8%B0%EC%88%A0-%EC%84%A0%EC%A0%95-%EA%B7%BC%EA%B1%B0)
+[깃허브에서 보기][(https://github.com/100-hours-a-week/1-team-YouTIL-fe/wiki/%5BFE%5D-%EA%B8%B0%EC%88%A0-%EC%84%A0%EC%A0%95-%EA%B7%BC%EA%B1%B0)](https://github.com/100-hours-a-week/1-team-YouTIL-fe/wiki/%ED%94%84%EB%A1%A0%ED%8A%B8%EC%97%94%EB%93%9C-%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EB%8F%84%EB%A9%94%EC%9D%B8-%ED%85%8C%ED%81%AC%EC%8A%A4%ED%8E%99)
 
 
 ## 개발 일정
