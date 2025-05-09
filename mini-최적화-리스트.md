@@ -1,1 +1,1 @@
-- [5/9 최적화](https://github.com/100-hours-a-week/1-team-YouTIL-fe/wiki/5%EC%9B%94-10%EC%9D%BC-%EC%B5%9C%EC%A0%81%ED%99%94)
+- [5/9 최적화](https://github.com/100-hours-a-week/1-team-YouTIL-fe/wiki/5%EC%9B%94-9%EC%9D%BC-%EC%B5%9C%EC%A0%81%ED%99%94)
